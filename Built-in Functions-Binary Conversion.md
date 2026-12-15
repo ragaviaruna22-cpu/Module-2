@@ -15,9 +15,8 @@ print(bin(a))
 ```
 
 ## Output
-```text
+
 <img width="1632" height="190" alt="image" src="https://github.com/user-attachments/assets/1d7d7b4e-7eef-4706-8128-e50651da7a9c" />
 
-```
 ## Result
 The decimal number 16 is successfully converted into its binary representation (0b10000) using Python's built-in bin() function.
