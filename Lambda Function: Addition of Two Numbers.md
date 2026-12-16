@@ -10,18 +10,11 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 ```python
-num1 = int(input("Enter first number: "))
-num2 = int(input("Enter second number: "))
-
-f = lambda a, b: a + b
-
-print("Sum:", f(num1, num2))
+add=lambda a,b: a+b
+print("Sum of given is",add(int(input("Enter any number")),int(input('Enter any number'))))
 ```
 ## Output
-```text
-Enter first number: 12
-Enter second number: 8
-Sum: 20
-```
+<img width="841" height="142" alt="image" src="https://github.com/user-attachments/assets/b15c10b7-0337-4171-aa18-aec2d28ab863" />
+
 ## Result
 The Python program defining the lambda function f to calculate and print the sum of two user-entered integers was written and executed successfully.
