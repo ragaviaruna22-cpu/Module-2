@@ -20,20 +20,17 @@ To write a Python program that checks whether a given number is a **palindrome**
 num = int(input("Enter a number: "))
 temp = num
 rev = 0
-
 while temp > 0:
-  rev = (10 * rev) + temp % 10
-  temp = temp // 10
-
+    rev = (10 * rev) + (temp % 10)
+    temp = temp // 10
 if rev == num:
-  print(num, "is a palindrome.")
+    print("The number is a palindrome.")
 else:
-  print(num, "is not a palindrome.")
+    print("The number is not a palindrome.")
 ```
 ## Output
-```text
-Enter a number: 121
-121 is a palindrome.
-```
+<img width="436" height="292" alt="image" src="https://github.com/user-attachments/assets/b60fcf37-77bf-4961-8d4d-24685abed4f8" />
+<img width="427" height="287" alt="image" src="https://github.com/user-attachments/assets/8b597aca-ffa8-4cce-a28e-8312d714f565" />
+
 ## Result
 The Python program to check whether a given number is a palindrome using a while loop was written and executed successfully.
