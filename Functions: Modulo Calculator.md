@@ -12,20 +12,12 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 ```python
-def result(a, b):
-  mod = a % b
-  print("Modulo:", mod)
-
-
-num1 = int(input("Enter first number: "))
-num2 = int(input("Enter second number: "))
-result(num1, num2)
+def result(a,b):
+    return a%b
+print("Reminder is",result(int(input("Enter numerator:")),int(input("Enter Denominator:"))))
 ```
 ## Output
-```textEnter
-first number: 17
-Enter second number: 5
-Modulo: 2
-```
+<img width="866" height="168" alt="image" src="https://github.com/user-attachments/assets/04f12ab4-3354-447c-95fa-2ef9d86f9fe7" />
+
 ## Result
 The Python program defining the result function to calculate and print the modulo (%) of two user-entered integers was written and executed successfully.
